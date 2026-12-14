@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.41.4](https://github.com/matthewhartstonge/storage/compare/v0.41.3...v0.41.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/klauspost/compress from 1.18.7 to 1.20.2 ([#169](https://github.com/matthewhartstonge/storage/issues/169)) ([3e4e776](https://github.com/matthewhartstonge/storage/commit/3e4e77607f1adcfcd6d4721ea6a0cc1a18816480))
+
 ## [0.41.3](https://github.com/matthewhartstonge/storage/compare/v0.41.2...v0.41.3) (2026-11-26)
 
 
