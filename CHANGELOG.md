@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.41.5](https://github.com/matthewhartstonge/storage/compare/v0.41.4...v0.41.5) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp ([#171](https://github.com/matthewhartstonge/storage/issues/171)) ([41746ca](https://github.com/matthewhartstonge/storage/commit/41746cada1673d2c0a678d0c5cad71b2e92ad845))
+
 ## [0.41.4](https://github.com/matthewhartstonge/storage/compare/v0.41.3...v0.41.4) (2026-12-14)
 
 
